@@ -1,5 +1,6 @@
 from Product import Product
 from ProductManager import ProductManager
+from Cart import Cart
 
 manager = ProductManager()
 
@@ -14,3 +15,12 @@ manager.add_product(p3)
 manager.display_products()
 
 print("Total inventory value:", manager.total_inventory_value())
+
+cart = Cart()
+
+cart.add_to_cart(p1)
+cart.add_to_cart(p3)
+
+cart.show_cart()
+
+print("Total to pay:", cart.total_price())
