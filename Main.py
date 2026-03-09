@@ -3,7 +3,7 @@ from ProductManager import ProductManager
 
 manager = ProductManager()
 
-p1 = Product("Laptop", 1000, 5)
+p1 = Product("Gaming Laptop", 1200, 3)
 p2 = Product("Phone", 500, 10)
 p3 = Product("Tablet", 300, 7)
 
